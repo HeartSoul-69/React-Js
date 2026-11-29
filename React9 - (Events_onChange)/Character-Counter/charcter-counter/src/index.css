@@ -1,0 +1,29 @@
+.container {
+    height: 400px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 12px;
+    padding: 0%;
+    margin: 0;
+    border: 2px solid rgb(28, 87, 154);
+}
+
+.Heading-Container {
+
+}
+
+.Heading {
+
+}
+
+.sub-Heading {
+
+}
+
+.Text-Box {
+    padding: 10px;
+    height: 100px;
+    width: 300px;
+}
