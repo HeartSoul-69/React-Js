@@ -1,0 +1,82 @@
+body {
+  background-color: black;
+}
+
+.Container {
+    font-family: arial,sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.inner-Container {
+  margin-bottom: 50px;
+}
+
+.Heading {
+  color : white;
+}
+
+input {
+  padding : 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+  border: 1px solid black;
+}
+
+button {
+  padding:10px 20px;
+  border-radius: 6px;
+  font-size : 1rem;
+  font-weight: bold;
+  border : none;
+  cursor: pointer;
+}
+
+ol {
+  padding: 0%;
+}
+
+li {
+  border: 1px solid black;
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 1.5rem;
+  display : flex ;
+  align-items: center;
+  justify-content: center;
+  background-color: aliceblue;
+  font-weight: bold;
+  border-radius: 12px;
+}
+
+.Task-list {
+  flex : 1 ;
+}
+
+.Add-button {
+  background-color : rgb(139, 214, 139);
+  color: rgb(255, 255, 255);
+}
+.Add-button:hover {
+  background-color: rgb(98, 151, 98);;
+}
+
+.Delete-btn,.MoveUp-btn,.MoveDown-btn {
+  margin-left: 10px;
+  padding: 10px 15px;
+}
+
+.Delete-btn {
+  background-color: red;
+  color: white;
+}
+.Delete-btn:hover {
+  background-color: rgb(183, 8, 8);
+}
+
+.MoveUp-btn,.MoveDown-btn {
+  background-color: rgb(35, 128, 234);
+}
+.MoveUp-btn:hover , .MoveDown-btn:hover {
+  background-color: rgb(29, 99, 180);
+}
